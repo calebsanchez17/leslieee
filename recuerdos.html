@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Recuerdos 📸</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Animaciones personalizadas para la entrada suave de las fotos */
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Ocultar la barra de desplazamiento para que se vea más limpio */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-950 min-h-screen text-white relative font-sans antialiased">
+
+    <div class="pt-6 px-6 max-w-5xl mx-auto">
+        <a href="index.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-300 hover:text-yellow-400 bg-white/5 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 transition-all shadow-lg hover:shadow-yellow-500/20">
+            <i class="fa-solid fa-arrow-left"></i> Volver
+        </a>
+    </div>
+
+    <header class="text-center mt-6 mb-12 fade-in-up">
+        <span class="bg-blue-500/10 text-blue-400 border border-blue-500/20 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-widest shadow-sm">El Baúl de los Recuerdos</span>
+        <h2 class="text-4xl md:text-5xl font-black mt-4 text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-indigo-300 to-purple-300 tracking-tight">Momentos Inolvidables</h2>
+        <p class="text-slate-400 mt-2 text-sm md:text-base max-w-md mx-auto">Una pequeña línea de tiempo de nuestra gran amistad, porque los mejores momentos merecen ser guardados. ✨</p>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 pb-20">
+        
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/comida1.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 08 May 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Comida saludable jsjs</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/ella1.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 08 May 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">molestandonos con las fotos</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-purple-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.2s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black relative overflow-hidden">
+                <video src="img/parque.mp4" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-100" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()"></video>
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-purple-500/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center justify-center text-white text-xs font-bold shadow-lg shadow-purple-500/30">
+                    <i class="fa-solid fa-play mr-1.5"></i> Video
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5 pointer-events-none">
+                    <span class="inline-block bg-purple-500/20 text-purple-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-purple-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 29 May 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">en un parque</h4>
+                </div>
+            </div>  
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-purple-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.2s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black relative overflow-hidden">
+                <video src="img/video1.mp4" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-100" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()"></video>
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-purple-500/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center justify-center text-white text-xs font-bold shadow-lg shadow-purple-500/30">
+                    <i class="fa-solid fa-play mr-1.5"></i> Video
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5 pointer-events-none">
+                    <span class="inline-block bg-purple-500/20 text-purple-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-purple-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 07 Jun 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Caminando al parque del Amor</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/comida2.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 16 Jun 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Delicioso</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/gatito.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 03 Jul 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Lesliee con el gatito</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-purple-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.2s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black relative overflow-hidden">
+                <video src="img/free.mp4" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-100" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()"></video>
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-purple-500/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center justify-center text-white text-xs font-bold shadow-lg shadow-purple-500/30">
+                    <i class="fa-solid fa-play mr-1.5"></i> Video
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5 pointer-events-none">
+                    <span class="inline-block bg-purple-500/20 text-purple-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-purple-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 03 Jul 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Viendo a Lesliee dando puro rojo</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/ropa.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 12 Ago 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Viendo Ropita</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/rico.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 12 Ago 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Comiendo en el parque</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/dibujo.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 01 Set 2023
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Caleft haciendole un dibujo para Lesliee</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden shadow-2xl group cursor-pointer hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 fade-in-up" style="animation-delay: 0.1s;" onclick="openModal(this.querySelector('.media-item'))">
+            <div class="aspect-[4/5] bg-black overflow-hidden relative">
+                <img src="img/conversando.jpeg" class="media-item w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-90 group-hover:opacity-100" alt="Recuerdo">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                
+                <div class="absolute top-4 right-4 bg-black/40 backdrop-blur-md w-8 h-8 rounded-full flex items-center justify-center text-white/80 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i class="fa-solid fa-expand text-sm"></i>
+                </div>
+
+                <div class="absolute bottom-0 left-0 w-full p-5">
+                    <span class="inline-block bg-blue-500/20 text-blue-300 backdrop-blur-md text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider mb-2 border border-blue-500/30">
+                        <i class="fa-regular fa-calendar mr-1"></i> 01 Jun 2026
+                    </span>
+                    <h4 class="font-bold text-lg leading-tight text-white shadow-black drop-shadow-md">Tomando y Hablando de la vida</h4>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="mediaModal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4 sm:p-8 bg-black/90 backdrop-blur-xl transition-opacity duration-300 opacity-0" onclick="closeModal()">
+        
+        <button class="absolute top-6 right-6 w-12 h-12 bg-white/10 hover:bg-white/20 hover:text-red-400 text-white rounded-full flex items-center justify-center text-2xl transition-colors backdrop-blur-md z-50 border border-white/20" onclick="closeModal()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div id="modalContent" class="relative max-w-5xl w-full max-h-full flex justify-center items-center scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
+            </div>
+
+    </div>
+
+    <script>
+        const modal = document.getElementById('mediaModal');
+        const modalContent = document.getElementById('modalContent');
+
+        // Abrir el modal y clonar el elemento clickeado
+        function openModal(element) {
+            // Limpiar contenido anterior (para que el video anterior no siga sonando)
+            modalContent.innerHTML = ''; 
+
+            if (element.tagName === 'IMG') {
+                const img = document.createElement('img');
+                img.src = element.src;
+                img.className = 'max-w-full max-h-[85vh] object-contain rounded-2xl shadow-[0_0_50px_rgba(0,0,0,0.8)] border border-white/10';
+                modalContent.appendChild(img);
+            } 
+            else if (element.tagName === 'VIDEO') {
+                const video = document.createElement('video');
+                video.src = element.src;
+                video.controls = true; // Activa los controles nativos (Pantalla completa, volumen)
+                video.autoplay = true; // Empieza a reproducir automáticamente
+                video.className = 'max-w-full max-h-[85vh] object-contain rounded-2xl shadow-[0_0_50px_rgba(0,0,0,0.8)] border border-white/10 bg-black';
+                modalContent.appendChild(video);
+            }
+
+            // Mostrar el modal con animación suave
+            modal.classList.remove('hidden');
+            // Pequeño delay para que la transición de CSS surta efecto
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+        }
+
+        // Cerrar el modal
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            
+            // Esperar que termine la animación para ocultarlo y borrar el contenido
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modalContent.innerHTML = ''; // Esto detiene el video automáticamente
+            }, 300);
+        }
+
+        // Cerrar presionando la tecla Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape" && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

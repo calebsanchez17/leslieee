@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra PlayList 🎵</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-slate-950 min-h-screen flex flex-col justify-between text-white p-4">
+
+    <div class="pt-4">
+        <a href="index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-400 hover:text-white transition-colors">
+            <i class="fa-solid fa-arrow-left"></i> Volver al Inicio
+        </a>
+    </div>
+
+    <main class="max-w-md w-full mx-auto my-auto py-6">
+        <div class="bg-gradient-to-b from-neutral-900 to-neutral-950 border border-neutral-800 p-6 rounded-3xl shadow-2xl">
+            
+            <div class="flex justify-center mb-6">
+                <div class="w-52 h-52 rounded-full border-4 border-neutral-800 overflow-hidden shadow-2xl relative flex items-center justify-center bg-black">
+                    <img id="trackImage" src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500" class="w-full h-full object-cover opacity-80 animate-[spin_20s_linear_infinite] paused" alt="Cover">
+                    <div class="w-10 h-10 bg-neutral-950 border-4 border-neutral-800 rounded-full absolute"></div>
+                </div>
+            </div>
+
+            <div class="text-center mb-6">
+                <h2 id="trackTitle" class="text-2xl font-bold text-white tracking-tight">Sin Ti</h2>
+                <p id="trackArtist" class="text-yellow-400 text-sm font-medium mt-1">Reik</p>
+            </div>
+
+            <audio id="audioPlayer" src=""></audio>
+
+            <div class="mb-6">
+                <input type="range" id="progressBar" value="0" class="w-full h-1 bg-neutral-700 rounded-lg appearance-none cursor-pointer accent-yellow-400">
+                <div class="flex justify-between text-xs text-neutral-400 mt-2">
+                    <span id="currentTime">0:00</span>
+                    <span id="durationTime">0:00</span>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-center gap-8 mb-6">
+                <button onclick="prevTrack()" class="text-2xl text-neutral-400 hover:text-white transition-colors"><i class="fa-solid fa-backward-step"></i></button>
+                <button onclick="togglePlay()" id="playBtn" class="w-16 h-16 rounded-full bg-yellow-500 hover:bg-yellow-400 text-black flex items-center justify-center text-2xl shadow-lg shadow-yellow-500/20 hover:scale-105 transition-all"><i class="fa-solid fa-play ml-1"></i></button>
+                <button onclick="nextTrack()" class="text-2xl text-neutral-400 hover:text-white transition-colors"><i class="fa-solid fa-forward-step"></i></button>
+            </div>
+
+            <div class="space-y-2 border-t border-neutral-800 pt-4" id="trackList">
+                </div>
+
+        </div>
+    </main>
+
+    <script src="js/playlist.js"></script>
+</body>
+</html>
