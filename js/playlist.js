@@ -2,7 +2,8 @@
 const tracks = [
     { title: "Eres la mejor Lesliee", artist: "Río Roma - Mi Persona Favorita", src: "musica/mipersona.mp3", img: "img/gatito.jpeg" },
     { title: "Siempre cuenta conmigo", artist: "Río Roma - Cuenta Conmigo", src: "musica/cuenta.mp3", img: "img/ella1.jpeg" },
-    { title: "Te quiero Lesliee", artist: "Morat, Mahou - 23", src: "musica/vida.mp3", img: "img/conversando.jpeg" }
+    { title: "Te quiero Lesliee", artist: "Morat, Mahou - 23", src: "musica/vida.mp3", img: "img/conversando.jpeg" },
+    { title: "En las buenas y en las malas", artist: "Marshmello ft. Bastille - Happier ", src: "musica/happier.mp3", img: "img/ropa.jpeg" }
 ];
 
 let currentTrackIndex = 0;
